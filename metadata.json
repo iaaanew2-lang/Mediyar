@@ -1,0 +1,6 @@
+{
+  "name": "مدیار - سامانه دریافت خدمات دارویی",
+  "description": "سامانه مدیریت و تحویل نسخه و خدمات دارویی مدیار",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
